@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-powered Breast Cancer Detection System — Early detection saves lives. Upload mammograms for instant AI-assisted analysis and diagnosis.">
+    <title>Breast Cancer Detection System — AI-Powered Diagnosis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- ============ NAVIGATION ============ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/>
+                    <path d="M20 8 C20 8, 12 14, 12 20 C12 26, 16 32, 20 32 C24 32, 28 26, 28 20 C28 14, 20 8, 20 8Z" fill="currentColor" opacity="0.2" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M14 18 L18 22 L26 14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>BreastCare<span class="logo-accent">AI</span></span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#analysis" class="nav-link">Analysis</a>
+                <a href="#results" class="nav-link">Results</a>
+                <a href="#information" class="nav-link">Information</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============ HERO / LANDING ============ -->
+    <section class="hero" id="home">
+        <div class="hero-bg-elements">
+            <div class="hero-circle hero-circle-1"></div>
+            <div class="hero-circle hero-circle-2"></div>
+            <div class="hero-circle hero-circle-3"></div>
+            <div class="hero-grid"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="3" fill="#d4567a"/><circle cx="8" cy="8" r="6" stroke="#d4567a" stroke-width="1" opacity="0.4"/></svg>
+                    AI-Powered Healthcare Technology
+                </div>
+                <h1 class="hero-title">
+                    Breast Cancer<br>
+                    <span class="title-gradient">Detection System</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Leveraging advanced artificial intelligence and deep learning models 
+                    to assist healthcare professionals with early breast cancer detection. 
+                    Our system analyzes mammographic images with clinical-grade precision.
+                </p>
+                <div class="hero-actions">
+                    <a href="#analysis" class="btn btn-primary" id="startAnalysisBtn">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 3v14M3 10h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        Start Analysis
+                    </a>
+                    <a href="#information" class="btn btn-secondary">
+                        Learn More
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                </div>
+                <!-- Awareness Ribbon -->
+                <div class="awareness-ribbon-container">
+                    <svg class="awareness-ribbon" viewBox="0 0 60 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M30 0 C30 0, 10 20, 10 35 C10 50, 20 55, 30 70 C40 55, 50 50, 50 35 C50 20, 30 0, 30 0Z" fill="url(#ribbonGrad)" opacity="0.9"/>
+                        <path d="M30 15 C30 15, 20 28, 20 35 C20 42, 25 48, 30 55 C35 48, 40 42, 40 35 C40 28, 30 15, 30 15Z" fill="white" opacity="0.15"/>
+                        <defs>
+                            <linearGradient id="ribbonGrad" x1="10" y1="0" x2="50" y2="80" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#e8839e"/>
+                                <stop offset="1" stop-color="#c44d72"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span class="ribbon-text">Breast Cancer Awareness</span>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card-stack">
+                    <div class="hero-visual-card card-scan">
+                        <div class="scan-header">
+                            <span class="scan-dot"></span>
+                            <span>Mammogram Analysis</span>
+                        </div>
+                        <div class="scan-body">
+                            <div class="scan-image-placeholder">
+                                <svg viewBox="0 0 120 120" fill="none">
+                                    <rect x="10" y="10" width="100" height="100" rx="8" stroke="#d4567a" stroke-width="1" opacity="0.3"/>
+                                    <circle cx="60" cy="55" r="30" stroke="#d4567a" stroke-width="1.5" stroke-dasharray="4 3"/>
+                                    <circle cx="50" cy="50" r="5" fill="#d4567a" opacity="0.4"/>
+                                    <line x1="20" y1="90" x2="100" y2="90" stroke="#d4567a" stroke-width="0.5" opacity="0.3"/>
+                                    <line x1="20" y1="95" x2="80" y2="95" stroke="#d4567a" stroke-width="0.5" opacity="0.2"/>
+                                    <line x1="20" y1="100" x2="60" y2="100" stroke="#d4567a" stroke-width="0.5" opacity="0.15"/>
+                                </svg>
+                            </div>
+                            <div class="scan-metrics">
+                                <div class="scan-metric">
+                                    <span class="metric-label">Status</span>
+                                    <span class="metric-value metric-benign">Benign</span>
+                                </div>
+                                <div class="scan-metric">
+                                    <span class="metric-label">Confidence</span>
+                                    <span class="metric-value">96.8%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-visual-card card-stats">
+                        <div class="mini-chart">
+                            <div class="chart-bar" style="--h: 40%"></div>
+                            <div class="chart-bar" style="--h: 65%"></div>
+                            <div class="chart-bar" style="--h: 45%"></div>
+                            <div class="chart-bar" style="--h: 80%"></div>
+                            <div class="chart-bar" style="--h: 60%"></div>
+                            <div class="chart-bar" style="--h: 90%"></div>
+                            <div class="chart-bar" style="--h: 75%"></div>
+                        </div>
+                        <span class="stats-label">Analysis Trend</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats Cards -->
+        <div class="stats-section">
+            <div class="stats-container">
+                <div class="stat-card" id="statAccuracy">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number" data-target="97.4">0</span><span class="stat-suffix">%</span>
+                        <span class="stat-label">Detection Accuracy</span>
+                    </div>
+                </div>
+                <div class="stat-card" id="statPatients">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number" data-target="12847">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Patients Analyzed</span>
+                    </div>
+                </div>
+                <div class="stat-card" id="statReports">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number" data-target="8523">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Reports Generated</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ ANALYSIS / UPLOAD ============ -->
+    <section class="section analysis-section" id="analysis">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Diagnostic Tool</span>
+                <h2 class="section-title">Upload & Analysis</h2>
+                <p class="section-desc">Upload a mammogram or medical image for AI-assisted breast cancer screening analysis.</p>
+            </div>
+            <div class="analysis-grid">
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-zone" id="uploadZone">
+                        <div class="upload-icon">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <rect x="4" y="4" width="40" height="40" rx="8" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/>
+                                <path d="M24 14v20M14 24h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M16 30l8-8 8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+                            </svg>
+                        </div>
+                        <h3 class="upload-title">Drag & Drop Medical Image</h3>
+                        <p class="upload-hint">or click to browse files</p>
+                        <p class="upload-formats">Supports: DICOM, PNG, JPG, TIFF — Max 50MB</p>
+                        <input type="file" id="fileInput" accept="image/*,.dcm" hidden>
+                    </div>
+                    <!-- Preview -->
+                    <div class="upload-preview" id="uploadPreview" style="display:none;">
+                        <div class="preview-image-wrap">
+                            <img id="previewImage" alt="Uploaded mammogram preview">
+                            <button class="preview-remove" id="removeImage" aria-label="Remove image">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                            </button>
+                        </div>
+                        <div class="preview-info">
+                            <span class="preview-name" id="fileName"></span>
+                            <span class="preview-size" id="fileSize"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="analysis-panel">
+                    <div class="analysis-stages" id="analysisStages">
+                        <div class="stage" data-stage="1">
+                            <div class="stage-indicator">
+                                <div class="stage-circle">1</div>
+                                <div class="stage-line"></div>
+                            </div>
+                            <div class="stage-content">
+                                <h4>Image Preprocessing</h4>
+                                <p>Noise reduction, contrast enhancement, and normalization</p>
+                            </div>
+                        </div>
+                        <div class="stage" data-stage="2">
+                            <div class="stage-indicator">
+                                <div class="stage-circle">2</div>
+                                <div class="stage-line"></div>
+                            </div>
+                            <div class="stage-content">
+                                <h4>Feature Extraction</h4>
+                                <p>Deep learning model identifies tissue patterns and anomalies</p>
+                            </div>
+                        </div>
+                        <div class="stage" data-stage="3">
+                            <div class="stage-indicator">
+                                <div class="stage-circle">3</div>
+                                <div class="stage-line"></div>
+                            </div>
+                            <div class="stage-content">
+                                <h4>Classification</h4>
+                                <p>Neural network classifies findings as benign or malignant</p>
+                            </div>
+                        </div>
+                        <div class="stage" data-stage="4">
+                            <div class="stage-indicator">
+                                <div class="stage-circle">4</div>
+                            </div>
+                            <div class="stage-content">
+                                <h4>Report Generation</h4>
+                                <p>Comprehensive diagnostic report with confidence scores</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary btn-analyze" id="analyzeBtn" disabled>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="2"/><path d="M13 13l4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        Analyze Image
+                    </button>
+                    <!-- Loading bar -->
+                    <div class="analysis-progress" id="analysisProgress" style="display:none;">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <span class="progress-text" id="progressText">Initializing analysis...</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ RESULTS DASHBOARD ============ -->
+    <section class="section results-section" id="results">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Diagnostic Report</span>
+                <h2 class="section-title">Results Dashboard</h2>
+                <p class="section-desc">AI-generated analysis results and diagnostic insights.</p>
+            </div>
+            <!-- Default: no results -->
+            <div class="results-empty" id="resultsEmpty">
+                <svg viewBox="0 0 80 80" fill="none">
+                    <rect x="10" y="10" width="60" height="60" rx="12" stroke="#d4567a" stroke-width="1.5" opacity="0.3"/>
+                    <path d="M30 35h20M30 42h14M30 49h8" stroke="#d4567a" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+                    <circle cx="55" cy="55" r="12" stroke="#d4567a" stroke-width="1.5" opacity="0.3"/>
+                    <path d="M55 50v10M50 55h10" stroke="#d4567a" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+                </svg>
+                <h3>No Analysis Results Yet</h3>
+                <p>Upload and analyze a mammogram image to view diagnostic results here.</p>
+            </div>
+            <!-- Results Content (hidden by default) -->
+            <div class="results-content" id="resultsContent" style="display:none;">
+                <div class="results-grid">
+                    <!-- Classification Card -->
+                    <div class="result-card result-classification">
+                        <div class="result-card-header">
+                            <h3>Classification Result</h3>
+                            <span class="result-badge" id="resultBadge">Benign</span>
+                        </div>
+                        <div class="classification-display">
+                            <div class="classification-icon" id="classificationIcon">
+                                <svg viewBox="0 0 64 64" fill="none">
+                                    <circle cx="32" cy="32" r="28" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M20 32l8 8 16-16" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="classification-details">
+                                <span class="classification-label" id="classLabel">Benign Tissue Detected</span>
+                                <span class="classification-sub">No malignant indicators found in the analyzed region</span>
+                            </div>
+                        </div>
+                        <div class="confidence-section">
+                            <div class="confidence-header">
+                                <span>Confidence Score</span>
+                                <span class="confidence-value" id="confidenceValue">96.8%</span>
+                            </div>
+                            <div class="confidence-bar">
+                                <div class="confidence-fill" id="confidenceFill" style="width:96.8%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Risk Gauge -->
+                    <div class="result-card result-gauge">
+                        <h3>Risk Assessment</h3>
+                        <div class="gauge-container">
+                            <svg class="gauge-svg" viewBox="0 0 200 120">
+                                <defs>
+                                    <linearGradient id="gaugeGrad" x1="0" y1="0" x2="1" y2="0">
+                                        <stop offset="0%" stop-color="#4ade80"/>
+                                        <stop offset="50%" stop-color="#facc15"/>
+                                        <stop offset="100%" stop-color="#ef4444"/>
+                                    </linearGradient>
+                                </defs>
+                                <path d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="#f3e8ec" stroke-width="12" stroke-linecap="round"/>
+                                <path d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="url(#gaugeGrad)" stroke-width="12" stroke-linecap="round" stroke-dasharray="251" stroke-dashoffset="251" id="gaugeArc"/>
+                                <circle cx="100" cy="100" r="4" fill="#d4567a" id="gaugeNeedle"/>
+                                <line x1="100" y1="100" x2="40" y2="100" stroke="#d4567a" stroke-width="2" stroke-linecap="round" id="gaugeLine" transform="rotate(0, 100, 100)"/>
+                            </svg>
+                            <div class="gauge-labels">
+                                <span>Low</span>
+                                <span>Moderate</span>
+                                <span>High</span>
+                            </div>
+                            <div class="gauge-value" id="gaugeValue">Low Risk</div>
+                        </div>
+                    </div>
+
+                    <!-- Feature Importance -->
+                    <div class="result-card result-features">
+                        <h3>Feature Importance</h3>
+                        <div class="feature-bars">
+                            <div class="feature-item">
+                                <div class="feature-label">
+                                    <span>Texture Analysis</span>
+                                    <span class="feature-pct">34%</span>
+                                </div>
+                                <div class="feature-bar"><div class="feature-fill" style="--w:34%"></div></div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-label">
+                                    <span>Shape Irregularity</span>
+                                    <span class="feature-pct">28%</span>
+                                </div>
+                                <div class="feature-bar"><div class="feature-fill" style="--w:28%"></div></div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-label">
+                                    <span>Margin Definition</span>
+                                    <span class="feature-pct">18%</span>
+                                </div>
+                                <div class="feature-bar"><div class="feature-fill" style="--w:18%"></div></div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-label">
+                                    <span>Density Pattern</span>
+                                    <span class="feature-pct">12%</span>
+                                </div>
+                                <div class="feature-bar"><div class="feature-fill" style="--w:12%"></div></div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-label">
+                                    <span>Calcification</span>
+                                    <span class="feature-pct">8%</span>
+                                </div>
+                                <div class="feature-bar"><div class="feature-fill" style="--w:8%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Medical Report Summary -->
+                    <div class="result-card result-report">
+                        <h3>Medical Report Summary</h3>
+                        <div class="report-content">
+                            <div class="report-row">
+                                <span class="report-key">Patient Scan ID</span>
+                                <span class="report-val" id="reportScanId">MG-2026-04821</span>
+                            </div>
+                            <div class="report-row">
+                                <span class="report-key">Analysis Date</span>
+                                <span class="report-val" id="reportDate">—</span>
+                            </div>
+                            <div class="report-row">
+                                <span class="report-key">BI-RADS Category</span>
+                                <span class="report-val" id="reportBirads">Category 2 — Benign</span>
+                            </div>
+                            <div class="report-row">
+                                <span class="report-key">Tissue Density</span>
+                                <span class="report-val" id="reportDensity">Heterogeneously Dense (C)</span>
+                            </div>
+                            <div class="report-row">
+                                <span class="report-key">Recommendation</span>
+                                <span class="report-val" id="reportRec">Routine screening in 12 months</span>
+                            </div>
+                        </div>
+                        <div class="report-disclaimer">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M8 5v3M8 10.5v.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                            This AI-generated report is for screening purposes only and does not constitute a medical diagnosis. Please consult a qualified healthcare professional.
+                        </div>
+                        <button class="btn btn-primary btn-download" id="downloadReport">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 2v10M5 8l4 4 4-4M3 14h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            Download PDF Report
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ INFORMATION SECTION ============ -->
+    <section class="section info-section" id="information">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Patient Education</span>
+                <h2 class="section-title">Understanding Breast Cancer</h2>
+                <p class="section-desc">Evidence-based information for patients, caregivers, and clinical professionals.</p>
+            </div>
+
+            <!-- Info Tabs -->
+            <div class="info-tabs">
+                <button class="info-tab active" data-tab="about">About</button>
+                <button class="info-tab" data-tab="risk">Risk Factors</button>
+                <button class="info-tab" data-tab="symptoms">Symptoms</button>
+                <button class="info-tab" data-tab="prevention">Prevention</button>
+                <button class="info-tab" data-tab="screening">Screening</button>
+            </div>
+
+            <!-- Tab Panels -->
+            <div class="info-panels">
+                <!-- About -->
+                <div class="info-panel active" id="panel-about">
+                    <div class="info-panel-grid">
+                        <div class="info-text">
+                            <h3>What is Breast Cancer?</h3>
+                            <p>Breast cancer is a disease where cells in the breast grow out of control. There are different types of breast cancer, determined by which cells in the breast turn into cancer. It can begin in different parts of the breast — the ducts, the lobules, or the connective tissue.</p>
+                            <p>Most breast cancers begin in the ducts or lobules. Breast cancer can spread outside the breast through blood vessels and lymph vessels. When breast cancer spreads to other parts of the body, it is said to have metastasized.</p>
+                            <div class="info-highlight">
+                                <strong>Key Fact:</strong> Breast cancer is the most common cancer among women worldwide, with approximately 2.3 million new cases diagnosed annually.
+                            </div>
+                        </div>
+                        <div class="info-visual">
+                            <div class="info-stat-grid">
+                                <div class="info-stat-card">
+                                    <span class="info-stat-num">1 in 8</span>
+                                    <span class="info-stat-txt">Women will be diagnosed in their lifetime</span>
+                                </div>
+                                <div class="info-stat-card">
+                                    <span class="info-stat-num">99%</span>
+                                    <span class="info-stat-txt">5-year survival rate when detected early</span>
+                                </div>
+                                <div class="info-stat-card">
+                                    <span class="info-stat-num">2.3M</span>
+                                    <span class="info-stat-txt">New cases diagnosed worldwide annually</span>
+                                </div>
+                                <div class="info-stat-card">
+                                    <span class="info-stat-num">80%</span>
+                                    <span class="info-stat-txt">Of lumps found are non-cancerous</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Risk Factors -->
+                <div class="info-panel" id="panel-risk">
+                    <div class="info-cards-grid">
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                            </div>
+                            <h4>Age</h4>
+                            <p>Risk increases with age. Most breast cancers are diagnosed in women over 50 years old.</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C8 2 4 6 4 10c0 6 8 12 8 12s8-6 8-12c0-4-4-8-8-8z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
+                            </div>
+                            <h4>Genetic Mutations</h4>
+                            <p>Inherited mutations in BRCA1 and BRCA2 genes significantly increase the risk of breast cancer.</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="1.5"/><circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="currentColor" stroke-width="1.5"/></svg>
+                            </div>
+                            <h4>Family History</h4>
+                            <p>Having a first-degree relative with breast cancer approximately doubles the risk.</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                            </div>
+                            <h4>Dense Breast Tissue</h4>
+                            <p>Women with dense breasts have a higher risk and are harder to screen on mammograms.</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" stroke="currentColor" stroke-width="1.5"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                            </div>
+                            <h4>Lifestyle Factors</h4>
+                            <p>Obesity, alcohol consumption, physical inactivity, and hormone therapy can increase risk.</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <svg viewBox="0 0 24 24" fill="none"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" stroke="currentColor" stroke-width="1.5"/><line x1="4" y1="22" x2="4" y2="15" stroke="currentColor" stroke-width="1.5"/></svg>
+                            </div>
+                            <h4>Radiation Exposure</h4>
+                            <p>Previous radiation therapy to the chest area before age 30 increases breast cancer risk.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Symptoms -->
+                <div class="info-panel" id="panel-symptoms">
+                    <div class="symptoms-grid">
+                        <div class="symptom-item">
+                            <div class="symptom-num">01</div>
+                            <div class="symptom-info">
+                                <h4>New Lump or Mass</h4>
+                                <p>A new lump or mass in the breast or underarm area is the most common symptom. It may be hard, irregular, and painless — though some can be soft, round, or tender.</p>
+                            </div>
+                        </div>
+                        <div class="symptom-item">
+                            <div class="symptom-num">02</div>
+                            <div class="symptom-info">
+                                <h4>Breast Shape Changes</h4>
+                                <p>Swelling of all or part of the breast, skin dimpling, or changes in breast size and shape that are new or asymmetric.</p>
+                            </div>
+                        </div>
+                        <div class="symptom-item">
+                            <div class="symptom-num">03</div>
+                            <div class="symptom-info">
+                                <h4>Skin Changes</h4>
+                                <p>Skin irritation, redness, scaliness, thickening, or dimpling of the breast skin (sometimes resembling an orange peel).</p>
+                            </div>
+                        </div>
+                        <div class="symptom-item">
+                            <div class="symptom-num">04</div>
+                            <div class="symptom-info">
+                                <h4>Nipple Changes</h4>
+                                <p>Nipple retraction (turning inward), nipple discharge other than breast milk, or changes in nipple appearance.</p>
+                            </div>
+                        </div>
+                        <div class="symptom-item">
+                            <div class="symptom-num">05</div>
+                            <div class="symptom-info">
+                                <h4>Pain</h4>
+                                <p>Persistent pain in any area of the breast that does not go away. While most breast pain is not cancer, it should be evaluated.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prevention -->
+                <div class="info-panel" id="panel-prevention">
+                    <div class="prevention-grid">
+                        <div class="prevention-card">
+                            <div class="prevention-number">01</div>
+                            <h4>Regular Physical Activity</h4>
+                            <p>At least 150 minutes of moderate aerobic activity or 75 minutes of vigorous activity per week can reduce risk by up to 25%.</p>
+                        </div>
+                        <div class="prevention-card">
+                            <div class="prevention-number">02</div>
+                            <h4>Maintain Healthy Weight</h4>
+                            <p>Excess body fat, especially after menopause, increases estrogen levels and breast cancer risk. Aim for a BMI within the healthy range.</p>
+                        </div>
+                        <div class="prevention-card">
+                            <div class="prevention-number">03</div>
+                            <h4>Limit Alcohol Intake</h4>
+                            <p>Even moderate alcohol consumption increases risk. If you drink, limit to no more than one drink per day.</p>
+                        </div>
+                        <div class="prevention-card">
+                            <div class="prevention-number">04</div>
+                            <h4>Balanced Nutrition</h4>
+                            <p>A diet rich in fruits, vegetables, whole grains, and lean proteins supports overall health and may lower cancer risk.</p>
+                        </div>
+                        <div class="prevention-card">
+                            <div class="prevention-number">05</div>
+                            <h4>Breastfeeding</h4>
+                            <p>Women who breastfeed for a total of one year or more have a reduced risk of breast cancer.</p>
+                        </div>
+                        <div class="prevention-card">
+                            <div class="prevention-number">06</div>
+                            <h4>Avoid Smoking</h4>
+                            <p>Smoking is linked to a small increase in breast cancer risk, particularly in premenopausal women and long-term smokers.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Screening -->
+                <div class="info-panel" id="panel-screening">
+                    <div class="screening-content">
+                        <div class="screening-timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-age">20–39</div>
+                                <div class="timeline-info">
+                                    <h4>Clinical Breast Exam</h4>
+                                    <p>Every 1–3 years. Perform monthly breast self-exams to become familiar with how your breasts normally look and feel.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-age">40–44</div>
+                                <div class="timeline-info">
+                                    <h4>Optional Annual Mammogram</h4>
+                                    <p>Women in this age group have the option to start annual screening mammograms based on personal risk assessment.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-age">45–54</div>
+                                <div class="timeline-info">
+                                    <h4>Annual Mammogram</h4>
+                                    <p>Women should get annual mammograms. Additional screening with breast MRI may be recommended for high-risk individuals.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-age">55+</div>
+                                <div class="timeline-info">
+                                    <h4>Mammogram Every 1–2 Years</h4>
+                                    <p>Women can switch to biennial screening or continue annual mammograms. Screening should continue as long as overall health is good.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="screening-callout">
+                            <h4>AI-Assisted Screening</h4>
+                            <p>Our system uses convolutional neural networks trained on over 200,000 mammographic images to assist radiologists in identifying subtle patterns that may indicate early-stage breast cancer. AI does not replace clinical judgment — it enhances it.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#home" class="nav-logo">
+                        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/>
+                            <path d="M20 8 C20 8, 12 14, 12 20 C12 26, 16 32, 20 32 C24 32, 28 26, 28 20 C28 14, 20 8, 20 8Z" fill="currentColor" opacity="0.2" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M14 18 L18 22 L26 14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>BreastCare<span class="logo-accent">AI</span></span>
+                    </a>
+                    <p class="footer-desc">AI-powered breast cancer detection assisting healthcare professionals with early diagnosis and screening.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Platform</h4>
+                    <a href="#home">Home</a>
+                    <a href="#analysis">Analysis</a>
+                    <a href="#results">Results</a>
+                    <a href="#information">Information</a>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Resources</h4>
+                    <a href="#information">About Breast Cancer</a>
+                    <a href="#information">Risk Factors</a>
+                    <a href="#information">Prevention Tips</a>
+                    <a href="#information">Screening Guidelines</a>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Medical Disclaimer</a>
+                    <a href="#">HIPAA Compliance</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 BreastCareAI. All rights reserved. For clinical screening assistance only.</p>
+                <p class="footer-credit">Project by Samaira Raina</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
